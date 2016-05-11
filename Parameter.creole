@@ -1,0 +1,15 @@
+The Craften Launcher can be started with quite a few parameters.
+
+The syntax is as follows {{{--<parameter>=<value>}}} or for simplified flags {{{--<parameter>}}}
+
+|=Parameter |=Description |=Example
+| version   | Defines the minecraft version | 1.6.2 |
+| user    | Minecraft login credentials. Username or email adress | notch |
+| pass      | Your minecraft password | AwesomePizza |
+| server    | IP adress for a minecraft server wich will be joined after start (+Port, when not 25565) | [[server:start|144.76.69.42:25565]] |
+| mcpath    | Minecraft folder path | C:\Users\CraftenUser\AppData\Roaming\.minecraft |
+| xmx       | xmx java memory | 4096M |
+| quickplay       | Starts minecraft directly if ready without any further interactions needed |  |
+| profileid | Picks a profileid saved in craftenlauncher_profiles.json and attemp to login | 54bnb5br_profileid_berb4b3 |
+| forcelogin | User need to enter credentials | |
+| fullscreen | Start minecraft in fullscreen | |
